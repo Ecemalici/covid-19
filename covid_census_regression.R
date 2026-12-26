@@ -19,7 +19,7 @@ getwd()
 
 #-----Section-03-Data Frame & Data Set-----
 # Reading the data from csv file and putting it into new data-frame.
-DS7006.Data <- read.csv("u2550212_DS7006_CW2_data.csv", stringsAsFactors = FALSE)
+DS7006.Data <- read.csv("covid_census_data.csv", stringsAsFactors = FALSE)
 # To inspect top 6 rows of the data and variable head for general view of data-set.
 head(DS7006.Data)
 # The counterpart of head() is tail(), which prints the last six rows.
